@@ -1,4 +1,16 @@
-kubectl apply -f nodejs-configmap.yaml
-kubectl apply -f nodejs-pods.yaml
-kubectl port-forward pod/nodejs-pod 3000:3000
-open localhost:3000
+kubectl get pods -n dev -l app=frontend
+
+kubectl get pods -n prod -l app=backend
+
+kubectl get pods -n dev -l app=frontend,env=dev
+
+kubectl delete pods --all -n dev
+
+kubectl delete pods --all -n prod
+
+kubectl delete svc --all
+
+kubectl delete deployments --all
+
+kubectl delete namespace dev
+kubectl delete namespace prod
