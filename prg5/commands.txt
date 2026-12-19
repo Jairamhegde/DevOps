@@ -1,0 +1,6 @@
+docker compose up -d --build
+
+open localhost:8080
+
+# get the password
+docker exec jenkins-ci cat <the path shown there>
