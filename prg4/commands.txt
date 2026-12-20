@@ -1,0 +1,9 @@
+
+# important to map the host port to container port
+docker run -d --name test -p 3000:3000 prg5
+
+# then git commands
+git add .
+git commit
+git remote add origin
+git push
